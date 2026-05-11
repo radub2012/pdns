@@ -10,7 +10,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: KineticCafe/actions-dco@1c23966ecce077f76671a61caabeb13eefc72a51 # 1.3.8
+      - uses: KineticCafe/actions-dco@f7fe2fdfb5808e2528042be3919b67079100b96b # 3.0.0
         with:
           exempt-authors: |
             @powerdns.com
